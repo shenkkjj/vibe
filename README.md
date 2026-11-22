@@ -19,14 +19,28 @@ Agent 会按 grill → design → plan → build → review → release 推进�
 git clone https://github.com/shenkkjj/vibe.git ~/.agents/skills/vibe
 ```
 
-Windows 用户可以把仓库放到 `%USERPROFILE%\.agents\skills\vibe`。
+在 Windows PowerShell 中运行以下命令。
+
+```powershell
+git clone https://github.com/shenkkjj/vibe.git "$env:USERPROFILE\.agents\skills\vibe"
+```
+
+## 使用
+
+在项目目录打开已加载技能的 Agent，在对话里点名 `vibe`。
+
+> 用 vibe 接手这个项目。先看看代码和现有文档，告诉我现在做到哪一步，再从那一步继续。
+
+项目默认用自己的 Markdown 文档记录需求、设计、计划和进度。已启用 `.vibe-flow` 的项目可以沿用账本。查看[技能入口](SKILL.md)和[账本说明](references/engine.md)。
 
 ## 测试
 
+在技能仓库根目录用 Python 3.10 或更新版本运行测试。只需标准库。
+
 ```bash
-python -m pytest tests
+python -B -m unittest discover -s tests
 ```
 
-## 协议
+## 许可证
 
 [MIT License](LICENSE)
