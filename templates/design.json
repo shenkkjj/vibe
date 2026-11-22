@@ -1,0 +1,21 @@
+{
+  "document": {
+    "path": ".vibe-flow/contracts/design-v1.md",
+    "sha256": "REPLACE_WITH_SHA256"
+  },
+  "requirements_sha256": "REPLACE_WITH_REQUIREMENTS_SHA256",
+  "attachments": [],
+  "checks": [
+    {
+      "id": "D1",
+      "acceptance": [
+        "A1"
+      ],
+      "kind": "behavior",
+      "reference": {
+        "path": ".vibe-flow/contracts/design-v1.md",
+        "sha256": "REPLACE_WITH_SHA256"
+      }
+    }
+  ]
+}

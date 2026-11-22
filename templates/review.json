@@ -1,0 +1,37 @@
+{
+  "id": "R-T1-1",
+  "session_id": "FRESH-REVIEWER-SESSION-ID",
+  "author_session_id": "IMPLEMENTER-SESSION-ID",
+  "scope": "task",
+  "task_id": "T1",
+  "context": {
+    "source": "REPLACE_WITH_SNAPSHOT_SOURCE",
+    "requirements": "REPLACE_WITH_REQUIREMENTS_SHA256",
+    "design": "REPLACE_WITH_DESIGN_SHA256",
+    "plan": "REPLACE_WITH_PLAN_SHA256"
+  },
+  "inputs": [
+    {
+      "path": ".vibe-flow/contracts/requirements-v1.json",
+      "sha256": "REPLACE_WITH_SHA256"
+    },
+    {
+      "path": ".vibe-flow/contracts/design-v1.json",
+      "sha256": "REPLACE_WITH_SHA256"
+    },
+    {
+      "path": ".vibe-flow/contracts/plan-v1.json",
+      "sha256": "REPLACE_WITH_SHA256"
+    },
+    {
+      "path": ".vibe-flow/evidence/self-check-1.json",
+      "sha256": "REPLACE_WITH_SHA256"
+    }
+  ],
+  "completed": false,
+  "verdict": "blocked",
+  "findings": [],
+  "resolutions": [],
+  "timestamp": "REPLACE_WITH_ISO8601_TIMESTAMP_WITH_TIMEZONE",
+  "attempt_resolutions": []
+}

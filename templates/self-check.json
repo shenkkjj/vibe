@@ -1,0 +1,50 @@
+{
+  "id": "E-T1-1",
+  "kind": "self_check",
+  "task_id": "T1",
+  "session_id": "IMPLEMENTER-SESSION-ID",
+  "context": {
+    "source": "REPLACE_WITH_SNAPSHOT_SOURCE",
+    "requirements": "REPLACE_WITH_REQUIREMENTS_SHA256",
+    "design": "REPLACE_WITH_DESIGN_SHA256",
+    "plan": "REPLACE_WITH_PLAN_SHA256"
+  },
+  "acceptance": [
+    {
+      "id": "A1",
+      "result": "pass",
+      "command": "REPLACE_WITH_ACTUAL_COMMAND_OR_ACTION",
+      "expected": "REPLACE_WITH_EXPECTED",
+      "actual": "REPLACE_WITH_OBSERVED",
+      "artifact": {
+        "path": ".vibe-flow/artifacts/result.txt",
+        "sha256": "REPLACE_WITH_SHA256"
+      }
+    }
+  ],
+  "timestamp": "REPLACE_WITH_ISO8601_TIMESTAMP_WITH_TIMEZONE",
+  "environment": "REPLACE_WITH_OS_RUNTIME_AND_ACTUAL_ENVIRONMENT",
+  "design_checks": [
+    {
+      "id": "D1",
+      "result": "blocked",
+      "command": "REPLACE_WITH_ACTUAL_COMPARISON_ACTION",
+      "expected": "REPLACE_WITH_APPROVED_DESIGN_EXPECTATION",
+      "actual": "REPLACE_WITH_OBSERVED_RESULT",
+      "reference": {
+        "path": ".vibe-flow/contracts/design-v1.md",
+        "sha256": "REPLACE_WITH_SHA256"
+      },
+      "artifact": {
+        "path": ".vibe-flow/artifacts/self-check-design-comparison-v1.md",
+        "sha256": "REPLACE_WITH_SHA256"
+      },
+      "observed": [
+        {
+          "path": ".vibe-flow/artifacts/self-check-actual-v1.txt",
+          "sha256": "REPLACE_WITH_SHA256"
+        }
+      ]
+    }
+  ]
+}

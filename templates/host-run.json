@@ -1,0 +1,74 @@
+{
+  "id": "E-HOST-1",
+  "kind": "host_run",
+  "host_id": "local",
+  "session_id": "OPERATOR-SESSION-ID",
+  "context": {
+    "source": "REPLACE_WITH_SNAPSHOT_SOURCE",
+    "requirements": "REPLACE_WITH_REQUIREMENTS_SHA256",
+    "design": "REPLACE_WITH_DESIGN_SHA256",
+    "plan": "REPLACE_WITH_PLAN_SHA256"
+  },
+  "environment": "REPLACE_WITH_REAL_OS_RUNTIME_DEVICE_AND_CLEAN_PROFILE",
+  "acceptance": [
+    {
+      "id": "A1",
+      "result": "pass",
+      "command": "REPLACE_WITH_ACTUAL_COMMAND_OR_ACTION",
+      "expected": "REPLACE_WITH_EXPECTED",
+      "actual": "REPLACE_WITH_OBSERVED",
+      "artifact": {
+        "path": ".vibe-flow/artifacts/result.txt",
+        "sha256": "REPLACE_WITH_SHA256"
+      }
+    }
+  ],
+  "installation": {
+    "method": "REPLACE_WITH_ACTUAL_INSTALL_OR_DEPLOY",
+    "clean_environment": true,
+    "artifact": {
+      "path": ".vibe-flow/artifacts/install.txt",
+      "sha256": "REPLACE_WITH_SHA256"
+    }
+  },
+  "launch": {
+    "action": "REPLACE_WITH_LAUNCH_ACTION",
+    "artifact": {
+      "path": ".vibe-flow/artifacts/launch.txt",
+      "sha256": "REPLACE_WITH_SHA256"
+    }
+  },
+  "actions": [
+    {
+      "action": "REPLACE_WITH_CORE_USER_JOURNEY",
+      "artifact": {
+        "path": ".vibe-flow/artifacts/journey.txt",
+        "sha256": "REPLACE_WITH_SHA256"
+      }
+    }
+  ],
+  "timestamp": "REPLACE_WITH_ISO8601_TIMESTAMP_WITH_TIMEZONE",
+  "design_checks": [
+    {
+      "id": "D1",
+      "result": "blocked",
+      "command": "REPLACE_WITH_ACTUAL_COMPARISON_ACTION",
+      "expected": "REPLACE_WITH_APPROVED_DESIGN_EXPECTATION",
+      "actual": "REPLACE_WITH_OBSERVED_RESULT",
+      "reference": {
+        "path": ".vibe-flow/contracts/design-v1.md",
+        "sha256": "REPLACE_WITH_SHA256"
+      },
+      "artifact": {
+        "path": ".vibe-flow/artifacts/host-run-design-comparison-v1.md",
+        "sha256": "REPLACE_WITH_SHA256"
+      },
+      "observed": [
+        {
+          "path": ".vibe-flow/artifacts/host-run-actual-v1.txt",
+          "sha256": "REPLACE_WITH_SHA256"
+        }
+      ]
+    }
+  ]
+}

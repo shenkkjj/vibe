@@ -1,0 +1,13 @@
+{
+  "stage": "requirements",
+  "step": "REPLACE_WITH_CURRENT_STEP",
+  "summary": "REPLACE_WITH_KNOWN_CURRENT_FACTS",
+  "next_action": "REPLACE_WITH_ONE_EXECUTABLE_NEXT_ACTION",
+  "read_first": [
+    ".vibe-flow/working/drafts/requirements.md"
+  ],
+  "open_questions": [],
+  "waiting_for": "none",
+  "decisions": [],
+  "completed": []
+}

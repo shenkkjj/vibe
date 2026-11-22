@@ -1,0 +1,32 @@
+# vibe
+
+把一个想法或已有仓库，一步步做成能运行、能交接、能发布的软件产品。
+
+Agent 会按 grill → design → plan → build → review → release 推进：先问清需求、定设计、排计划（这三步都要你确认），再开发、独立复核、发布。全程用 PRD / DESIGN / PLAN / STATUS 记录，换会话或换 Agent 也能接着做。
+
+适用于从零做应用、网站、工具或游戏，给现有产品加较大功能，或接手做到一半的项目。不用于纯问答、需求已清楚且不改变产品行为的一次性小修复，或非软件交付任务。
+
+## 安装
+
+把本目录放到 Agent 能加载的 skills 路径，例如：
+
+- 用户级：`~/.agents/skills/vibe`
+- 项目级：`.agents/skills/vibe` 或 `.cursor/skills/vibe`
+
+用 Git 安装：
+
+```bash
+git clone https://github.com/shenkkjj/vibe.git ~/.agents/skills/vibe
+```
+
+Windows 用户可以把仓库放到 `%USERPROFILE%\.agents\skills\vibe`。
+
+## 测试
+
+```bash
+python -m pytest tests
+```
+
+## 协议
+
+[MIT License](LICENSE)

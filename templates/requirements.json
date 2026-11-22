@@ -1,0 +1,18 @@
+{
+  "document": {
+    "path": ".vibe-flow/contracts/requirements-v1.md",
+    "sha256": "REPLACE_WITH_SHA256"
+  },
+  "acceptance": [
+    {
+      "id": "A1",
+      "required": true
+    }
+  ],
+  "hosts": [
+    {
+      "id": "local"
+    }
+  ],
+  "source_excludes": []
+}

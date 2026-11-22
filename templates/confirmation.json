@@ -1,0 +1,11 @@
+{
+  "id": "CONF-REQ-1",
+  "contract": "requirements",
+  "contract_sha256": "REPLACE_WITH_REQUIREMENTS_SHA256",
+  "decision": "approved",
+  "actor": "user",
+  "evidence": {
+    "path": ".vibe-flow/confirmations/user-message.txt",
+    "sha256": "REPLACE_WITH_SHA256"
+  }
+}

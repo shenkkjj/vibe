@@ -1,0 +1,53 @@
+{
+  "document": {
+    "path": ".vibe-flow/contracts/plan-v1.md",
+    "sha256": "REPLACE_WITH_SHA256"
+  },
+  "requirements_sha256": "REPLACE_WITH_REQUIREMENTS_SHA256",
+  "design_sha256": "REPLACE_WITH_DESIGN_SHA256",
+  "tasks": [
+    {
+      "id": "T1",
+      "depends_on": [],
+      "acceptance": [
+        "A1"
+      ],
+      "outcome": "REPLACE_WITH_OBSERVABLE_RESULT",
+      "run": "REPLACE_WITH_REAL_ENTRYPOINT",
+      "document": {
+        "path": ".vibe-flow/tasks/T1-v1.md",
+        "sha256": "REPLACE_WITH_SHA256"
+      },
+      "design_checks": [
+        "D1"
+      ],
+      "execution": {
+        "scope": [
+          "REPLACE_WITH_PROJECT_RELATIVE_PATH"
+        ],
+        "prerequisites": [
+          "REPLACE_WITH_ACTUAL_CONDITION_OR_USE_EMPTY_ARRAY"
+        ],
+        "checks": [
+          {
+            "acceptance": [
+              "A1"
+            ],
+            "action": "REPLACE_WITH_ACTUAL_CHECK_ACTION",
+            "expected": "REPLACE_WITH_OBSERVABLE_EXPECTATION",
+            "failure_signal": "REPLACE_WITH_OBSERVABLE_FAILURE"
+          }
+        ]
+      }
+    }
+  ],
+  "project_rules": [
+    {
+      "path": "AGENTS.md",
+      "snapshot": {
+        "path": ".vibe-flow/rules/AGENTS-v1.md",
+        "sha256": "REPLACE_WITH_SHA256"
+      }
+    }
+  ]
+}
