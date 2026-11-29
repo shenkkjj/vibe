@@ -9,7 +9,7 @@ description: >
   不要用于纯问答、需求已清且不改变产品行为的一次性小修复，或非软件交付任务。
 license: MIT
 metadata:
-  version: "2026.11.29.1"
+  version: "2026.11.29.2"
 ---
 
 # vibe coding 产品开发工作流
