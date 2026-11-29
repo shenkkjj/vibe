@@ -1,5 +1,5 @@
 ---
-name: vibe-coding
+name: vibe
 description: >
   把一个想法或已有仓库一步步做成能运行、能交接、能发布的软件产品：
   先问清需求、定设计、排计划（这三步都要用户确认），再开发、独立复核、发布；
@@ -9,7 +9,7 @@ description: >
   不要用于纯问答、需求已清且不改变产品行为的一次性小修复，或非软件交付任务。
 license: MIT
 metadata:
-  version: "2026.11.29.2"
+  version: "2026.11.29.3"
 ---
 
 # vibe coding 产品开发工作流

@@ -1,6 +1,6 @@
 # vibe coding
 
-先把想法或做到一半的项目问清楚，再做成能运行、能交接、能发布的软件。`vibe-coding` 是一套给 Agent 用的技能：你确认范围和取舍，Agent 负责方案、实现和验证。
+先把想法或做到一半的项目问清楚，再做成能运行、能交接、能发布的软件。vibe coding 是一套给 Agent 用的技能，技能 id 仍是 `vibe`：你确认范围和取舍，Agent 负责方案、实现和验证。
 
 默认按六个阶段推进：grill → design → plan → build → review → release。需求、设计和计划需你确认后，Agent 再按计划开发；能不能交付，看实际运行结果和独立审查。这些记录写在项目文档里，换会话或换 Agent 时可以从已有进度继续。
 
@@ -10,12 +10,12 @@
 
 把完整的 `vibe/` 目录放进你的 Agent 会扫描的技能目录。常见位置有用户级 `~/.agents/skills/vibe`，以及项目级 `.agents/skills/vibe` 或 `.cursor/skills/vibe`。具体位置按客户端的技能加载方式选择；客户端没有自动发现时，也可以请 Agent 直接读取该目录下的 `SKILL.md`。 [客户端接入说明](references/compatibility.md#加载)
 
-克隆地址和安装目录目前仍使用 `shenkkjj/vibe` 与 `vibe/`，与尚未改名的 GitHub 仓库一致。加载后的技能 id 是 `vibe-coding`。
+仓库在 GitHub 上的地址是 `shenkkjj/vibe-coding`，安装时仍放到目录 `vibe/`。加载后的技能 id 是 `vibe`。
 
 在 Bash 或 Zsh 中，用 Git 安装到用户目录。
 
 ```bash
-git clone https://github.com/shenkkjj/vibe.git ~/.agents/skills/vibe
+git clone https://github.com/shenkkjj/vibe-coding.git ~/.agents/skills/vibe
 ```
 
 以后更新同一份安装：
@@ -28,7 +28,7 @@ git pull
 在 Windows PowerShell 中运行以下命令。
 
 ```powershell
-git clone https://github.com/shenkkjj/vibe.git "$env:USERPROFILE\.agents\skills\vibe"
+git clone https://github.com/shenkkjj/vibe-coding.git "$env:USERPROFILE\.agents\skills\vibe"
 ```
 
 更新时进入安装目录再执行 `git pull`。
@@ -42,7 +42,7 @@ git pull
 
 ## 使用
 
-在要开发的项目目录打开 Agent，在对话中点名 `vibe-coding`。也可以请 Agent 读取安装目录下的 `SKILL.md`，再按其中的相对路径加载当前阶段。
+在要开发的项目目录打开 Agent，在对话中点名 `vibe`。也可以请 Agent 读取安装目录下的 `SKILL.md`，再按其中的相对路径加载当前阶段。
 
 ### 你和 Agent 各自负责什么
 
@@ -52,19 +52,19 @@ Agent 负责查证、方案、文档、代码、测试和验证，技术选型�
 
 ### 从一个想法开始
 
-> 用 vibe-coding 做一个本地 CSV 合并工具。输入一个目录，按文件名顺序合并里面表头相同的 CSV，输出只保留一行表头。发现表头不一致时，报出文件名并停止。先和我确认这版的范围和验收条件。
+> 用 vibe 做一个本地 CSV 合并工具。输入一个目录，按文件名顺序合并里面表头相同的 CSV，输出只保留一行表头。发现表头不一致时，报出文件名并停止。先和我确认这版的范围和验收条件。
 
 这条需求可以用两组文件验收。第一组使用相同表头，核对合并后的行顺序和表头数量。第二组混入表头不同的文件，核对提示中的文件名和停止行为。
 
 ### 给现有产品加功能
 
-> 用 vibe-coding 给这个已有的笔记应用加上按标签导出 Markdown。先看现有代码和文档，确认这版只做导出、不改同步和分享，再给出范围、验收和实现顺序，等我确认后再改代码。
+> 用 vibe 给这个已有的笔记应用加上按标签导出 Markdown。先看现有代码和文档，确认这版只做导出、不改同步和分享，再给出范围、验收和实现顺序，等我确认后再改代码。
 
 给现有产品加较大的功能，或会改动主流程的变更，仍先问清受影响的范围，而不是直接改代码。已经确认且仍然有效的需求、设计和计划可以沿用，只补这次要改的部分。
 
 ### 接手现有项目
 
-> 用 vibe-coding 接手这个项目。先看看代码和现有文档，告诉我现在做到哪一步，再从那一步继续。
+> 用 vibe 接手这个项目。先看看代码和现有文档，告诉我现在做到哪一步，再从那一步继续。
 
 换会话时也可以用这条提示。Agent 会核对项目文件，从 `docs/STATUS.md` 或等价记录中找出当前阶段、已确认版本、待审事项和下一步，并先说明当前在哪、已经完成什么、接下来做什么。已有等价的需求、设计和计划文档可以沿用，已经通过且仍然有效的阶段不必重走。 [接续记录模板](templates/status-fields.md)
 

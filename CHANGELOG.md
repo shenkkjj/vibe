@@ -2,6 +2,11 @@
 
 最新版本在最上面。版本号与根 `SKILL.md` 的 `metadata.version` 一致；记录方法见 [维护本包](references/compatibility.md#维护本包)。
 
+## 2026.11.29.3
+
+- GitHub 仓库改名为 `vibe-coding`。克隆地址改为 `https://github.com/shenkkjj/vibe-coding.git`，安装目录仍是 `vibe/`。
+- 公开技能 id 保持为 `vibe`（撤回此前改成 `vibe-coding` 的变更）。对外显示名仍为 vibe coding。
+
 ## 2026.11.29.2
 
 - 通篇加厚 README：在已重写的开头之后，补充安装与更新、你和 Agent 的分工、换会话接续、项目常见文档、`standard` / `lite` 的选用条件，以及交付时要同时核实的三件事。使用示例在原有「从想法开始」「接手现有项目」之外，增加一条给现有产品加功能的提示。不改变六个阶段、确认、审查和交付门槛。

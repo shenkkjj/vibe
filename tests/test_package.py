@@ -64,10 +64,7 @@ class PackageTests(unittest.TestCase):
             text = p.read_text(encoding='utf-8')
             self.assertTrue(text.startswith('---\n'), p)
             head = text.split('---', 2)[1]
-            # The checkout directory stays `vibe` until the GitHub repo is renamed;
-            # the public skill id on the root entry is `vibe-coding`.
-            expected = 'vibe-coding' if p.parent == ROOT else p.parent.name
-            self.assertIn(f'name: {expected}', head, p)
+            self.assertIn(f'name: {p.parent.name}', head, p)
             self.assertRegex(head, r'(?m)^description: .+', p)
 
     def test_all_local_markdown_links_exist_and_stay_in_package(self):
