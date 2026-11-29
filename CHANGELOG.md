@@ -2,6 +2,13 @@
 
 最新版本在最上面。版本号与根 `SKILL.md` 的 `metadata.version` 一致；记录方法见 [维护本包](references/compatibility.md#维护本包)。
 
+## 2026.11.29.1
+
+- 公开技能 id 改为 `vibe-coding`，对外显示名为 vibe coding。根 `SKILL.md` 的 `name`、README 的调用示例，以及 OpenAI 入口的显示名和默认提示已同步。六个阶段与确认、审查、交付门槛不变。
+- 重写 README 开头，把这套技能做什么、何时用说得更清楚；安装、使用、阶段、节奏、仓库结构和测试等原有章节保留。
+- 克隆与安装路径仍指向 `https://github.com/shenkkjj/vibe.git` 和目录 `vibe/`，因为 GitHub 仓库尚未改名。`.vibe-flow`、`vibe-interview`、`vibe-verify` 等账本与历史标识未改。
+- 本次验证范围为自动化回归，未重跑新会话行为盲测。
+
 ## 2026.11.22.2
 
 - 移除离线笔记界面示例及其专用测试。界面原型围绕项目主任务制作，按需沿用项目已有的组件。进行中的项目继续使用项目内已确认的原型。

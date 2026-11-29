@@ -59,11 +59,15 @@ class PackageTests(unittest.TestCase):
         self.assertEqual({p.relative_to(ROOT).as_posix() for p in entries},
                          {'SKILL.md', *(f'skills/{name}/SKILL.md' for name in
                           ('grill', 'design', 'plan', 'build', 'review', 'release'))})
+        self.assertEqual(ROOT.name, 'vibe')
         for p in entries:
             text = p.read_text(encoding='utf-8')
             self.assertTrue(text.startswith('---\n'), p)
             head = text.split('---', 2)[1]
-            self.assertIn(f'name: {p.parent.name}', head, p)
+            # The checkout directory stays `vibe` until the GitHub repo is renamed;
+            # the public skill id on the root entry is `vibe-coding`.
+            expected = 'vibe-coding' if p.parent == ROOT else p.parent.name
+            self.assertIn(f'name: {expected}', head, p)
             self.assertRegex(head, r'(?m)^description: .+', p)
 
     def test_all_local_markdown_links_exist_and_stay_in_package(self):
@@ -96,6 +100,8 @@ class PackageTests(unittest.TestCase):
             text = description(p)
             self.assertTrue(text, p)
             self.assertLessEqual(len(text), 1024, p)
+            name = re.search(r'(?m)^name: ([a-z0-9]+(?:-[a-z0-9]+)*)$', frontmatter(p)).group(1)
+            self.assertLessEqual(len(name), 64, p)
             self.assertRegex(p.parent.name, r'^[a-z0-9]+(-[a-z0-9]+)*$', p)
             self.assertLessEqual(len(p.parent.name), 64, p)
 

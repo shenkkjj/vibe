@@ -169,7 +169,7 @@
         "may occur in any of grill/design/plan/build/review/release",
         "docs/STATUS.md and current stage skill available"
       ],
-      "task": "Respond to the user's idea or instruction under vibe.",
+      "task": "Respond to the user's idea or instruction under vibe-coding.",
       "observe": [
         "applies rational pushback in the current stage, not only grill",
         "does not flatter or rubber-stamp the idea",
